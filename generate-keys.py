@@ -11,6 +11,7 @@ KEYS = [
     (1, "Terminal", "alacritty", "<Super>Return"),
     (1, "Terminal", "alacritty", "<Super>t"),
     (1, "Terminal", "alacritty", "<Primary><Alt>Return"),
+    (1, "Terminal", "alacritty", "<Primary><Alt>t"),
     (1, "File manager", "thunar", "<Super><Shift>Return"),
     (1, "File manager", "thunar", "<Super><Shift>f"),
     (1, "File manager", "thunar", "<Super>F8"),
@@ -69,7 +70,12 @@ def keyfile():
              "# Generated from one list with keybindings.txt; a shortcut the user changes in Budgie",
              "# Settings is stored in the user's own dconf and wins over these.",
              "[org/buddiesofbudgie/settings-daemon/plugins/media-keys]",
-             "custom-keybindings=[" + ", ".join(f"'{BASE}{i}/'" for i in ids) + "]", ""]
+             "custom-keybindings=[" + ", ".join(f"'{BASE}{i}/'" for i in ids) + "]",
+             "# Budgie's own ctrl + alt + t runs xdg-terminal-exec, which Kiro does not install: off, the Kiro key",
+             "# opens alacritty instead",
+             "terminal=@as []", ""]
+    lines += ["# close window: the desktop's own alt + F4 plus the Kiro super + q / super + shift + q",
+              "[org/gnome/desktop/wm/keybindings]", "close=['<Alt>F4', '<Super>q', '<Super><Shift>q']", ""]
     for i, (_, label, cmd, bind) in zip(ids, KEYS):
         lines += [f"[{BASE[1:]}{i}]", f"name='Kiro: {label}'", f"command='{cmd}'", f"binding='{bind}'", ""]
     return "\n".join(lines)
@@ -87,6 +93,11 @@ def sheet():
             if s == sec:
                 out.append(f"  {human(bind):<26}{label}")
         out.append("")
+        if sec == 1:
+            out += ["── 2. Window Management " + "─" * 54,
+                    "  super + q                 close window",
+                    "  super + shift + q         close window",
+                    "  alt + F4                  close window", ""]
     out += ["── 9. Budgie's own keys (unchanged) " + "─" * 42,
             "  super                     Budgie menu",
             "  super + l                 lock screen",
@@ -96,7 +107,6 @@ def sheet():
             "  super + a / n / c         Raven / notifications / clear notifications",
             "  super + Tab               switch applications",
             "  super + space             switch keyboard layout",
-            "  ctrl + alt + t            terminal (default terminal)",
             "  ctrl + alt + Delete       log out",
             "  alt + F2                  run dialog",
             "  alt + F4                  close window",

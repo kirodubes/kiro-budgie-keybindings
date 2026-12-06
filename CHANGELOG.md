@@ -5,11 +5,17 @@ All notable changes to **kiro-budgie-keybindings** are documented here. Dates ar
 ## 2026.12.06
 
 ### What Changed
+- **ctrl + alt + t opens alacritty.** Budgie's own ctrl + alt + t ran `xdg-terminal-exec`, which Kiro does not
+  install, so the key did nothing; it is switched off and the Kiro key takes over (Erik: alacritty everywhere).
+- **super + q and super + shift + q close the window** (as on the Kiro tiling window managers); alt + F4 stays.
 - Initial package: the Kiro keys for Budgie. 45 custom shortcuts from the ohmychadwm master set where Budgie leaves
   the key free: terminal, file manager, browsers, editors, tweak tools, pavucontrol, wallpaper keys, lock, logout
   menu, key sheet. Budgie's own keys stay as they are; super + F1 (Budgie help) is left to Budgie.
 
 ### Technical Details
+- `terminal=@as []` in `org/buddiesofbudgie/settings-daemon/plugins/media-keys` turns Budgie's terminal key off; the
+  bridge writes it as `undefined`. Close: `org/gnome/desktop/wm/keybindings close` = alt + F4, super + q,
+  super + shift + q (the bridge writes every binding of the list). Tested on a Belgian-layout box: both work.
 - Budgie custom shortcuts live on a relocatable gsettings path, which a gschema override cannot set, so they ship
   as system dconf defaults in `/etc/dconf/db/local.d/`; a user's own change wins. Budgie's `labwc_bridge.py` turns
   them into labwc keybinds live.

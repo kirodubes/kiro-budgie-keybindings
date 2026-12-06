@@ -10,6 +10,7 @@
   super + Return            Terminal
   super + t                 Terminal
   ctrl + alt + Return       Terminal
+  ctrl + alt + t            Terminal
   super + shift + Return    File manager
   super + shift + f         File manager
   super + F8                File manager
@@ -43,6 +44,11 @@
   ctrl + alt + m            Mintstick (ISO writer)
   super + ctrl + shift + a  AI agent (claude)
 
+── 2. Window Management ──────────────────────────────────────────────────────
+  super + q                 close window
+  super + shift + q         close window
+  alt + F4                  close window
+
 ── 6. Multimedia & Hardware ─────────────────────────────────────────────────
   ctrl + alt + u            Pavucontrol
   super + ctrl + a          Pavucontrol
@@ -66,7 +72,6 @@
   super + a / n / c         Raven / notifications / clear notifications
   super + Tab               switch applications
   super + space             switch keyboard layout
-  ctrl + alt + t            terminal (default terminal)
   ctrl + alt + Delete       log out
   alt + F2                  run dialog
   alt + F4                  close window
