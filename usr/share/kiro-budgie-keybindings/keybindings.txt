@@ -57,7 +57,7 @@
   super + ctrl + s          Show keybindings
   super + k                 Show keybindings
 
-── Budgie's own keys (unchanged) ─────────────────────────────────────────────
+── 9. Budgie's own keys (unchanged) ──────────────────────────────────────────
   super                     Budgie menu
   super + l                 lock screen
   super + d                 show desktop

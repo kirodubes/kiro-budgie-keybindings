@@ -87,7 +87,7 @@ def sheet():
             if s == sec:
                 out.append(f"  {human(bind):<26}{label}")
         out.append("")
-    out += ["── Budgie's own keys (unchanged) " + "─" * 45,
+    out += ["── 9. Budgie's own keys (unchanged) " + "─" * 42,
             "  super                     Budgie menu",
             "  super + l                 lock screen",
             "  super + d                 show desktop",

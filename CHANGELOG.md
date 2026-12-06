@@ -19,6 +19,7 @@ All notable changes to **kiro-budgie-keybindings** are documented here. Dates ar
   take the File menu key away from every app.
 - Lock runs Budgie's own screen locker over D-Bus (the command Budgie's super + l uses).
 - `generate-keys.py` writes the dconf file and both `keybindings.txt` copies from one list.
+- Budgie's own keys are section 9 of the sheet: kiro-keybindings only reads numbered `── N. Title ──` headers.
 
 ### Files Modified
 - `etc/dconf/db/local.d/50-kiro-budgie-keybindings`, `etc/skel/.config/budgie-desktop/keybindings.txt`,
