@@ -12,7 +12,7 @@ The Kiro keyboard shortcuts for the **Budgie** desktop: the same keys the Kiro t
 | `/usr/share/kiro-budgie-keybindings/keybindings.txt` | the same sheet, for users who already exist |
 
 Highlights: `super + Return` / `ctrl + alt + t` terminal (alacritty), `super + q` close window, `super + shift + f` file manager, `ctrl + alt + v/f/b/c/o` browsers,
-`ctrl + alt + e` ArchLinux Tweak Tool, `super + alt + n` next wallpaper, `super + ctrl + l` lock,
+`ctrl + alt + e` ArchLinux Tweak Tool, `alt + n` / `super + alt + n` next wallpaper, `super + ctrl + l` lock,
 `super + x` logout menu, `super + ctrl + s` / `super + k` the key sheet. The full list is in
 [keybindings.txt](usr/share/kiro-budgie-keybindings/keybindings.txt).
 

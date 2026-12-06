@@ -5,6 +5,8 @@ All notable changes to **kiro-budgie-keybindings** are documented here. Dates ar
 ## 2026.12.06
 
 ### What Changed
+- **alt + n / alt + p: next / previous wallpaper**, as on ohmychadwm, next to super + alt + n/p (Erik). alt + f and
+  alt + t stay free: they open the File and Tools menus in apps.
 - **ctrl + alt + t opens alacritty.** Budgie's own ctrl + alt + t ran `xdg-terminal-exec`, which Kiro does not
   install, so the key did nothing; it is switched off and the Kiro key takes over (Erik: alacritty everywhere).
 - **super + q and super + shift + q close the window** (as on the Kiro tiling window managers); alt + F4 stays.
