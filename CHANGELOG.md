@@ -2,6 +2,27 @@
 
 All notable changes to **kiro-budgie-keybindings** are documented here. Dates are `YYYY.MM.DD`, newest first.
 
+## 2026.12.07
+
+### What Changed
+- **No more red "Config errors detected" bar at Budgie login (for new users).** budgie-desktop 10.10.2's default
+  labwc config holds lines labwc rejects (110 errors at startup). A pacman hook now removes them after every
+  budgie-desktop install or upgrade; Budgie copies that file for each new user, so new users start without the bar.
+  Existing users keep their own copy in `~/.config/budgie-desktop/labwc/rc.xml`.
+
+### Technical Details
+- `usr/share/libalpm/hooks/kiro-budgie-labwc-clean.hook` (targets budgie-desktop and this package) runs
+  `usr/share/kiro-budgie-keybindings/clean-labwc-rc.py` on `/usr/share/budgie-desktop/labwc/rc.xml`: drops the 37
+  `key="undefined"` and 14 empty-action keybinds, `Above_Tab` → `grave`, `<layout>:…:</layout>` → `icon:…`, the
+  deprecated `windowSwitcher` attributes → `<osd style>`, drops `tapButtonMap default`. Idempotent; writes only on change.
+- Budgie's labwc bridge adds every key the user binds by itself, so the unbound entries are not needed.
+- Tested on picard: headless labwc logs 0 errors on the cleaned file (110 before); a fresh user's Budgie login shows
+  no bar, a user with the old copy still does.
+
+### Files Modified
+- `usr/share/libalpm/hooks/kiro-budgie-labwc-clean.hook` (new)
+- `usr/share/kiro-budgie-keybindings/clean-labwc-rc.py` (new)
+
 ## 2026.12.06
 
 ### What Changed

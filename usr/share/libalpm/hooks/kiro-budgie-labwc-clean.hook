@@ -1,0 +1,15 @@
+# budgie-desktop's /usr/share/budgie-desktop/labwc/rc.xml carries keys labwc rejects (key="undefined", empty actions,
+# Above_Tab, ...): a red "Config errors detected" bar at every Budgie login. Budgie copies that file to
+# ~/.config/budgie-desktop/labwc/rc.xml for a new user, so cleaning it after every budgie-desktop upgrade gives new
+# users a clean copy (2026-12-07, picard desktop test). See /usr/share/kiro-budgie-keybindings/clean-labwc-rc.py.
+[Trigger]
+Type = Package
+Operation = Install
+Operation = Upgrade
+Target = budgie-desktop
+Target = kiro-budgie-keybindings
+
+[Action]
+Description = Removing the lines labwc rejects from Budgie's default labwc config...
+When = PostTransaction
+Exec = /usr/bin/python3 /usr/share/kiro-budgie-keybindings/clean-labwc-rc.py
