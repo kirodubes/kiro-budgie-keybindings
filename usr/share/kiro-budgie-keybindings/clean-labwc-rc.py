@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
-"""Remove the lines labwc rejects from Budgie's default labwc rc.xml, so new users get no red config-error bar."""
+"""Fix the lines labwc rejects in Budgie's default labwc rc.xml, so new users get no red config-error bar."""
 import re
 import sys
 
 RC = "/usr/share/budgie-desktop/labwc/rc.xml"
 
-# budgie-desktop 10.10.2 ships 37 unbound keys as key="undefined" plus 14 with an empty action: labwc logs 110
-# errors and shows "Config errors detected" at every login (picard desktop test, 2026-12-07). The labwc bridge adds
-# every key the user binds by itself, so the unbound entries are not needed.
+# budgie-desktop 10.10.2's default makes labwc log 110 errors and show "Config errors detected" at every login
+# (picard desktop test, 2026-12-07). Every <keybind bridge="..."> must stay: Budgie's labwc bridge only fills in
+# the key of an entry that exists (volume, mic and others ship as key="undefined" placeholders), so removing one
+# leaves that key unbound. The placeholders get a key no keyboard sends instead.
 FIXES = [
-    (r'\s*<keybind [^>]*key="undefined">.*?</keybind>', ""),
-    (r'\s*<keybind [^>]*>\s*<action name="[^"]*" command="" />\s*</keybind>', ""),
+    (r'key="undefined"', 'key="XF86Launch9"'),
+    (r'<action name="" command="" />', '<action name="None" />'),
     (r'(key="[^"]*?)Above_Tab"', r'\1grave"'),
+    (r'(maximize-horizontally"[^>]*>\s*<action name="Maximize") direction="right"', r'\1 direction="horizontal"'),
+    (r'(maximize-vertically"[^>]*>\s*<action name="Maximize") direction="left"', r'\1 direction="vertical"'),
     (r"<layout>:([^<:]*):</layout>", r"<layout>icon:\1</layout>"),
     (r'<windowSwitcher style="([^"]*)"[^>]*/>', r'<windowSwitcher><osd style="\1" /></windowSwitcher>'),
     (r"\s*<tapButtonMap>default</tapButtonMap>", ""),

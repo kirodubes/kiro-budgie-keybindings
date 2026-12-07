@@ -12,12 +12,15 @@ All notable changes to **kiro-budgie-keybindings** are documented here. Dates ar
 
 ### Technical Details
 - `usr/share/libalpm/hooks/kiro-budgie-labwc-clean.hook` (targets budgie-desktop and this package) runs
-  `usr/share/kiro-budgie-keybindings/clean-labwc-rc.py` on `/usr/share/budgie-desktop/labwc/rc.xml`: drops the 37
-  `key="undefined"` and 14 empty-action keybinds, `Above_Tab` → `grave`, `<layout>:…:</layout>` → `icon:…`, the
-  deprecated `windowSwitcher` attributes → `<osd style>`, drops `tapButtonMap default`. Idempotent; writes only on change.
-- Budgie's labwc bridge adds every key the user binds by itself, so the unbound entries are not needed.
-- Tested on picard: headless labwc logs 0 errors on the cleaned file (110 before); a fresh user's Budgie login shows
-  no bar, a user with the old copy still does.
+  `usr/share/kiro-budgie-keybindings/clean-labwc-rc.py` on `/usr/share/budgie-desktop/labwc/rc.xml`:
+  `key="undefined"` → `key="XF86Launch9"` (a key no keyboard sends), empty actions → `<action name="None" />`,
+  `Above_Tab` → `grave`, Maximize `direction="right"/"left"` → `horizontal`/`vertical`, `<layout>:…:</layout>` →
+  `icon:…`, deprecated `windowSwitcher` attributes → `<osd style>`, drops `tapButtonMap default`. Idempotent.
+- **Every `<keybind bridge=...>` stays.** Budgie's labwc bridge only fills in the key of an entry that exists:
+  volume and mic ship as `key="undefined"` placeholders. The first build (26.12-06) removed the placeholders, and a
+  new user's volume and mic keys stayed unbound (picard run 0649); fixed the same day.
+- Tested on picard: headless labwc logs 0 errors (110 before); a fresh user's Budgie login has no red bar and
+  volume, mic and Alt+N pass (run 0709). A user with the old copy still has the bar.
 
 ### Files Modified
 - `usr/share/libalpm/hooks/kiro-budgie-labwc-clean.hook` (new)
