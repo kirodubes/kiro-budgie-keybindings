@@ -6,7 +6,7 @@ All notable changes to **kiro-budgie-keybindings** are documented here. Dates ar
 
 ### What Changed
 - **No more red "Config errors detected" bar at Budgie login (for new users).** budgie-desktop 10.10.2's default
-  labwc config holds lines labwc rejects (110 errors at startup). A pacman hook now removes them after every
+  labwc config holds lines labwc rejects (110 errors at startup). A pacman hook now fixes them after every
   budgie-desktop install or upgrade; Budgie copies that file for each new user, so new users start without the bar.
   Existing users keep their own copy in `~/.config/budgie-desktop/labwc/rc.xml`.
 
