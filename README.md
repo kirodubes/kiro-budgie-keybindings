@@ -29,6 +29,10 @@ shortcuts as **system dconf defaults**, so:
 pacman's `dconf-update` hook compiles the file on install and removal. The dconf profile that reads
 `/etc/dconf/db/local` (`system-db:local`) is part of every Kiro install.
 
+It also hides the bare "labwc" entry in the login screen. budgie-desktop pulls in labwc, which adds that
+session; on its own it opens labwc without any Kiro config, a partial desktop. Budgie uses labwc inside its own
+session, and the full Kiro labwc desktop comes with kiro-labwc as "Kiro labwc".
+
 ## Install
 
 ```bash

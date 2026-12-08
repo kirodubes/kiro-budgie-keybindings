@@ -2,6 +2,24 @@
 
 All notable changes to **kiro-budgie-keybindings** are documented here. Dates are `YYYY.MM.DD`, newest first.
 
+## 2026.12.08
+
+### What Changed
+- **No more half-working "labwc" session after installing Budgie.** budgie-desktop depends on labwc, and labwc adds
+  a "labwc" entry to the login screen's session list. Picked there, it opens bare labwc without any Kiro config.
+  A pacman hook now hides that entry. Budgie uses labwc inside its own session, and the full Kiro labwc desktop is
+  "Kiro labwc" from kiro-labwc.
+
+### Technical Details
+- `usr/share/libalpm/hooks/kiro-budgie-hide-labwc-session.hook` (targets labwc and this package, so it also runs
+  when labwc was installed first) appends `NoDisplay=true` to `/usr/share/wayland-sessions/labwc.desktop`, which
+  SDDM skips. Same line kiro-labwc's own hook adds; both check for it first, so it is never doubled. A labwc
+  upgrade restores the file and the hook hides it again.
+
+### Files Modified
+- `usr/share/libalpm/hooks/kiro-budgie-hide-labwc-session.hook` (new)
+- `README.md`
+
 ## 2026.12.07
 
 ### What Changed

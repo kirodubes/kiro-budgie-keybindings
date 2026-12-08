@@ -1,0 +1,15 @@
+# budgie-desktop depends on labwc, and labwc ships /usr/share/wayland-sessions/labwc.desktop: SDDM then lists a
+# "labwc" session that opens bare labwc without any Kiro config, a partial desktop (2026-12-08). Budgie only uses
+# labwc inside its own session, so hide that entry. kiro-labwc does the same and offers "Kiro labwc" instead; both
+# hooks check for the line first, so it is never added twice. Re-runs after every labwc upgrade restores the file.
+[Trigger]
+Type = Package
+Operation = Install
+Operation = Upgrade
+Target = labwc
+Target = kiro-budgie-keybindings
+
+[Action]
+Description = Hiding the bare labwc session (Budgie uses labwc inside its own session)...
+When = PostTransaction
+Exec = /usr/bin/sh -c "f=/usr/share/wayland-sessions/labwc.desktop; [ -f $f ] || exit 0; grep -qx NoDisplay=true $f || echo NoDisplay=true >> $f"
