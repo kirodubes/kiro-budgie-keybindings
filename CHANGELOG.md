@@ -14,11 +14,11 @@ All notable changes to **kiro-budgie-keybindings** are documented here. Dates ar
 - **The rest of ohmychadwm's keys where the desktop leaves them free** (Erik): super + KP_Enter terminal, super +
   shift + KP_Enter file manager, F12 terminal, ctrl + alt + q / w / comma (second keys for Alacritty Tweak Tool,
   Fastfetch Tweak Tool, Mintstick), ctrl + alt + k logout menu, super + ctrl + Print flameshot, alt + Left / Right
-  previous / next wallpaper, alt + Up / Down pause / resume Variety, super + ctrl + space Variety selector, super +
-  shift + Escape xkill, ctrl + shift + Print gnome-screenshot, super + v pavucontrol. Left out because the desktop
-  uses them: ctrl + Print (Budgie's own screenshot key).
+  previous / next wallpaper, alt + Up / Down pause / resume Variety, super + ctrl + space Variety selector, ctrl +
+  shift + Print gnome-screenshot, super + v pavucontrol. Left out because the desktop uses them: ctrl + Print
+  (Budgie's own screenshot key).
   Not taken over: the pywal (alt + shift) keys and kiro-powermenu (Erik). Checked against the desktop's own schemas
-  (Arch package defaults).
+  (Arch package defaults). xkill is left out too: Budgie runs on Wayland (Erik).
 
 ### Technical Details
 - `generate-keys.py` writes `[org/buddiesofbudgie/budgie-desktop-view] show=true, terminal='alacritty'` into the

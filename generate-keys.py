@@ -50,7 +50,6 @@ KEYS = [
     (1, "Alacritty Tweak Tool", "alacritty-tweak-tool", "<Primary><Alt>q"),
     (1, "Fastfetch Tweak Tool", "fastfetch-tweak-tool", "<Primary><Alt>w"),
     (1, "Mintstick (ISO writer)", "mintstick -m iso", "<Primary><Alt>comma"),
-    (1, "Kill a window (xkill)", "xkill", "<Super><Shift>Escape"),
     (1, "Screenshot (gnome-screenshot)", "gnome-screenshot -i", "<Primary><Shift>Print"),
     (1, "Screenshot (flameshot)", "flameshot gui", "<Super><Primary>Print"),
     (6, "Pavucontrol", "pavucontrol", "<Primary><Alt>u"),

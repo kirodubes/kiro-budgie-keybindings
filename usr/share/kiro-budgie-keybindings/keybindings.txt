@@ -49,7 +49,6 @@
   ctrl + alt + q            Alacritty Tweak Tool
   ctrl + alt + w            Fastfetch Tweak Tool
   ctrl + alt + comma        Mintstick (ISO writer)
-  super + shift + Escape    Kill a window (xkill)
   ctrl + shift + Print      Screenshot (gnome-screenshot)
   super + ctrl + Print      Screenshot (flameshot)
 
