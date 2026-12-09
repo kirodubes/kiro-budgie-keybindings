@@ -17,7 +17,7 @@ Sibling of `kiro-plasma-keybindings`; MATE, Cinnamon and GNOME packages are plan
   copies and refuses duplicates. Then `ruff check generate-keys.py`.
 - **Only keys Budgie leaves free.** Budgie's own list: generate it from a user's labwc `rc.xml` (`key="..."`) and
   check before adding a key. super + F1 is Budgie's help key.
-- Wallpaper keys are super + alt + n/p/f (as Plasma), not plain alt: alt + f is every app's File menu.
+- Wallpaper keys: super + alt + n/p/f plus plain alt + n/p/f/t as on ohmychadwm (Erik, 2026-12-09).
 
 ## Build
 Recipe `~/KIRO-PKG-BUILD-APPS/kiro-budgie-keybindings`, flow `flow-kiro-budgie-keybindings`, nemesis_repo.

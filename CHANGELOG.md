@@ -5,6 +5,8 @@ All notable changes to **kiro-budgie-keybindings** are documented here. Dates ar
 ## 2026.12.09
 
 ### What Changed
+- **alt + f / alt + t: favourite / trash wallpaper**, as on ohmychadwm (Erik). Before, alt + f and alt + t were
+  left unbound for app File/Tools menus. That was Claude's own call, never Erik's, and ohmychadwm and XFCE bind both.
 - **Desktop icons are on.** Budgie ships `budgie-desktop-view` with its icons switched off, so the live ISO's
   "Install kiro" launcher in `~/Desktop` never showed and users had to find Calamares in the menu. Kiro now turns
   them on, and "open in terminal" on the desktop uses alacritty instead of gnome-terminal, which Kiro does not
@@ -15,10 +17,12 @@ All notable changes to **kiro-budgie-keybindings** are documented here. Dates ar
   dconf defaults file. A user who turns the icons off in Budgie Settings keeps that choice (user dconf wins).
 - The file manager the keys launch (thunar) is installed by the ISO's budgie edition block and by ATT's Budgie
   list, not by this package.
+- alt + f / alt + t: two rows added after alt + n / alt + p; dconf file and both keybindings.txt regenerated.
 
 ### Files Modified
 - `generate-keys.py`
 - `etc/dconf/db/local.d/50-kiro-budgie-keybindings` (generated)
+- both `keybindings.txt` copies, `CLAUDE.md`
 
 ## 2026.12.08
 

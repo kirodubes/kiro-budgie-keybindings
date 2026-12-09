@@ -49,9 +49,11 @@ KEYS = [
     (6, "Variety next wallpaper", "variety -n", "<Super><Alt>n"),
     (6, "Variety previous wallpaper", "variety -p", "<Super><Alt>p"),
     (6, "Variety favorite wallpaper", "variety -f", "<Super><Alt>f"),
-    # alt + n / alt + p as on ohmychadwm; alt + f (File menu) and alt + t (Tools) stay free for the apps
+    # alt + n / p / f / t as on ohmychadwm
     (6, "Variety next wallpaper", "variety -n", "<Alt>n"),
     (6, "Variety previous wallpaper", "variety -p", "<Alt>p"),
+    (6, "Variety favorite wallpaper", "variety -f", "<Alt>f"),
+    (6, "Variety trash wallpaper", "variety -t", "<Alt>t"),
     (8, "Lock screen", LOCK, "<Super><Primary>l"),
     (8, "Logout menu", "archlinux-logout", "<Super>x"),
     (8, "Logout settings", "archlinux-logout --settings", "<Primary><Alt>l"),
