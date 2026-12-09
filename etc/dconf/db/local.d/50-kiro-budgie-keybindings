@@ -2,7 +2,7 @@
 # Generated from one list with keybindings.txt; a shortcut the user changes in Budgie
 # Settings is stored in the user's own dconf and wins over these.
 [org/buddiesofbudgie/settings-daemon/plugins/media-keys]
-custom-keybindings=['/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-01/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-02/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-03/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-04/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-05/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-06/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-07/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-08/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-09/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-10/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-11/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-12/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-13/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-14/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-15/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-16/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-17/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-18/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-19/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-20/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-21/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-22/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-23/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-24/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-25/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-26/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-27/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-28/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-29/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-30/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-31/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-32/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-33/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-34/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-35/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-36/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-37/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-38/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-39/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-40/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-41/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-42/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-43/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-44/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-45/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-46/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-47/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-48/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-49/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-50/']
+custom-keybindings=['/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-01/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-02/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-03/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-04/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-05/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-06/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-07/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-08/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-09/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-10/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-11/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-12/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-13/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-14/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-15/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-16/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-17/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-18/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-19/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-20/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-21/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-22/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-23/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-24/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-25/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-26/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-27/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-28/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-29/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-30/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-31/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-32/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-33/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-34/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-35/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-36/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-37/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-38/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-39/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-40/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-41/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-42/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-43/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-44/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-45/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-46/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-47/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-48/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-49/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-50/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-51/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-52/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-53/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-54/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-55/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-56/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-57/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-58/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-59/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-60/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-61/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-62/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-63/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-64/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-65/', '/org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-66/']
 # Budgie's own ctrl + alt + t runs xdg-terminal-exec, which Kiro does not install: off, the Kiro key
 # opens alacritty instead
 terminal=@as []
@@ -198,71 +198,151 @@ command='alacritty -e claude'
 binding='<Super><Primary><Shift>a'
 
 [org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-37]
+name='Kiro: Terminal'
+command='alacritty'
+binding='<Super>KP_Enter'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-38]
+name='Kiro: File manager'
+command='thunar'
+binding='<Super><Shift>KP_Enter'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-39]
+name='Kiro: Terminal'
+command='alacritty'
+binding='F12'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-40]
+name='Kiro: Alacritty Tweak Tool'
+command='alacritty-tweak-tool'
+binding='<Primary><Alt>q'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-41]
+name='Kiro: Fastfetch Tweak Tool'
+command='fastfetch-tweak-tool'
+binding='<Primary><Alt>w'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-42]
+name='Kiro: Mintstick (ISO writer)'
+command='mintstick -m iso'
+binding='<Primary><Alt>comma'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-43]
+name='Kiro: Kill a window (xkill)'
+command='xkill'
+binding='<Super><Shift>Escape'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-44]
+name='Kiro: Screenshot (gnome-screenshot)'
+command='gnome-screenshot -i'
+binding='<Primary><Shift>Print'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-45]
+name='Kiro: Screenshot (flameshot)'
+command='flameshot gui'
+binding='<Super><Primary>Print'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-46]
 name='Kiro: Pavucontrol'
 command='pavucontrol'
 binding='<Primary><Alt>u'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-38]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-47]
 name='Kiro: Pavucontrol'
 command='pavucontrol'
 binding='<Super><Primary>a'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-39]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-48]
 name='Kiro: Variety next wallpaper'
 command='variety -n'
 binding='<Super><Alt>n'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-40]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-49]
 name='Kiro: Variety previous wallpaper'
 command='variety -p'
 binding='<Super><Alt>p'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-41]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-50]
 name='Kiro: Variety favorite wallpaper'
 command='variety -f'
 binding='<Super><Alt>f'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-42]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-51]
 name='Kiro: Variety next wallpaper'
 command='variety -n'
 binding='<Alt>n'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-43]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-52]
 name='Kiro: Variety previous wallpaper'
 command='variety -p'
 binding='<Alt>p'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-44]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-53]
 name='Kiro: Variety favorite wallpaper'
 command='variety -f'
 binding='<Alt>f'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-45]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-54]
 name='Kiro: Variety trash wallpaper'
 command='variety -t'
 binding='<Alt>t'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-46]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-55]
+name='Kiro: Pavucontrol'
+command='pavucontrol'
+binding='<Super>v'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-56]
+name='Kiro: Variety previous wallpaper'
+command='variety -p'
+binding='<Alt>Left'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-57]
+name='Kiro: Variety next wallpaper'
+command='variety -n'
+binding='<Alt>Right'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-58]
+name='Kiro: Variety pause / resume'
+command='variety --toggle-pause'
+binding='<Alt>Up'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-59]
+name='Kiro: Variety resume'
+command='variety --resume'
+binding='<Alt>Down'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-60]
+name='Kiro: Variety wallpaper selector'
+command='variety --selector'
+binding='<Super><Primary>space'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-61]
 name='Kiro: Lock screen'
 command='dbus-send --type=method_call --dest=org.buddiesofbudgie.BudgieScreenlock /org/buddiesofbudgie/Screenlock org.buddiesofbudgie.BudgieScreenlock.Lock'
 binding='<Super><Primary>l'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-47]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-62]
 name='Kiro: Logout menu'
 command='archlinux-logout'
 binding='<Super>x'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-48]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-63]
+name='Kiro: Logout menu'
+command='archlinux-logout'
+binding='<Primary><Alt>k'
+
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-64]
 name='Kiro: Logout settings'
 command='archlinux-logout --settings'
 binding='<Primary><Alt>l'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-49]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-65]
 name='Kiro: Show keybindings'
 command='kiro-keybindings'
 binding='<Super><Primary>s'
 
-[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-50]
+[org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-66]
 name='Kiro: Show keybindings'
 command='kiro-keybindings'
 binding='<Super>k'

@@ -11,6 +11,14 @@ All notable changes to **kiro-budgie-keybindings** are documented here. Dates ar
   "Install kiro" launcher in `~/Desktop` never showed and users had to find Calamares in the menu. Kiro now turns
   them on, and "open in terminal" on the desktop uses alacritty instead of gnome-terminal, which Kiro does not
   install. Verified on the v26.12.09 Budgie ISO in VirtualBox: with `show=true` the Calamares icon appears.
+- **The rest of ohmychadwm's keys where the desktop leaves them free** (Erik): super + KP_Enter terminal, super +
+  shift + KP_Enter file manager, F12 terminal, ctrl + alt + q / w / comma (second keys for Alacritty Tweak Tool,
+  Fastfetch Tweak Tool, Mintstick), ctrl + alt + k logout menu, super + ctrl + Print flameshot, alt + Left / Right
+  previous / next wallpaper, alt + Up / Down pause / resume Variety, super + ctrl + space Variety selector, super +
+  shift + Escape xkill, ctrl + shift + Print gnome-screenshot, super + v pavucontrol. Left out because the desktop
+  uses them: ctrl + Print (Budgie's own screenshot key).
+  Not taken over: the pywal (alt + shift) keys and kiro-powermenu (Erik). Checked against the desktop's own schemas
+  (Arch package defaults).
 
 ### Technical Details
 - `generate-keys.py` writes `[org/buddiesofbudgie/budgie-desktop-view] show=true, terminal='alacritty'` into the
