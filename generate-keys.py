@@ -79,6 +79,9 @@ def keyfile():
              "terminal=@as []", ""]
     lines += ["# close window: the desktop's own alt + F4 plus the Kiro super + q / super + shift + q",
               "[org/gnome/desktop/wm/keybindings]", "close=['<Alt>F4', '<Super>q', '<Super><Shift>q']", ""]
+    lines += ["# desktop icons: upstream ships them off, so the live ISO's Install launcher would not show; its",
+              "# 'Open in terminal' defaults to gnome-terminal, which Kiro does not install",
+              "[org/buddiesofbudgie/budgie-desktop-view]", "show=true", "terminal='alacritty'", ""]
     for i, (_, label, cmd, bind) in zip(ids, KEYS):
         lines += [f"[{BASE[1:]}{i}]", f"name='Kiro: {label}'", f"command='{cmd}'", f"binding='{bind}'", ""]
     return "\n".join(lines)

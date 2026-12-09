@@ -2,6 +2,24 @@
 
 All notable changes to **kiro-budgie-keybindings** are documented here. Dates are `YYYY.MM.DD`, newest first.
 
+## 2026.12.09
+
+### What Changed
+- **Desktop icons are on.** Budgie ships `budgie-desktop-view` with its icons switched off, so the live ISO's
+  "Install kiro" launcher in `~/Desktop` never showed and users had to find Calamares in the menu. Kiro now turns
+  them on, and "open in terminal" on the desktop uses alacritty instead of gnome-terminal, which Kiro does not
+  install. Verified on the v26.12.09 Budgie ISO in VirtualBox: with `show=true` the Calamares icon appears.
+
+### Technical Details
+- `generate-keys.py` writes `[org/buddiesofbudgie/budgie-desktop-view] show=true, terminal='alacritty'` into the
+  dconf defaults file. A user who turns the icons off in Budgie Settings keeps that choice (user dconf wins).
+- The file manager the keys launch (thunar) is installed by the ISO's budgie edition block and by ATT's Budgie
+  list, not by this package.
+
+### Files Modified
+- `generate-keys.py`
+- `etc/dconf/db/local.d/50-kiro-budgie-keybindings` (generated)
+
 ## 2026.12.08
 
 ### What Changed

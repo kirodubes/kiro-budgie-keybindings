@@ -11,6 +11,12 @@ terminal=@as []
 [org/gnome/desktop/wm/keybindings]
 close=['<Alt>F4', '<Super>q', '<Super><Shift>q']
 
+# desktop icons: upstream ships them off, so the live ISO's Install launcher would not show; its
+# 'Open in terminal' defaults to gnome-terminal, which Kiro does not install
+[org/buddiesofbudgie/budgie-desktop-view]
+show=true
+terminal='alacritty'
+
 [org/buddiesofbudgie/settings-daemon/plugins/media-keys/custom-keybindings/custom-kiro-01]
 name='Kiro: Terminal'
 command='alacritty'
