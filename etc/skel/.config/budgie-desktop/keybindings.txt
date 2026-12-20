@@ -51,6 +51,7 @@
   ctrl + alt + comma        Mintstick (ISO writer)
   ctrl + shift + Print      Screenshot (gnome-screenshot)
   super + ctrl + Print      Screenshot (flameshot)
+  super + ctrl + shift + g  Gaming Tweak Tool
 
 ── 2. Window Management ──────────────────────────────────────────────────────
   super + q                 close window
