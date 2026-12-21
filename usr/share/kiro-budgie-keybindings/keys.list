@@ -1,0 +1,66 @@
+custom-kiro-01	── 1.	  super + Return            Terminal
+custom-kiro-02	── 1.	  super + t                 Terminal
+custom-kiro-03	── 1.	  ctrl + alt + Return       Terminal
+custom-kiro-04	── 1.	  ctrl + alt + t            Terminal
+custom-kiro-05	── 1.	  super + shift + Return    File manager
+custom-kiro-06	── 1.	  super + shift + f         File manager
+custom-kiro-07	── 1.	  super + F8                File manager
+custom-kiro-08	── 1.	  super + shift + b         Browser (Vivaldi)
+custom-kiro-09	── 1.	  super + shift + n         Editor (VS Code)
+custom-kiro-10	── 1.	  super + e                 Editor (VS Code)
+custom-kiro-11	── 1.	  super + F2                Editor (VS Code)
+custom-kiro-12	── 1.	  super + shift + m         Spotify
+custom-kiro-13	── 1.	  super + F10               Spotify
+custom-kiro-14	── 1.	  super + F3                Inkscape
+custom-kiro-15	── 1.	  super + F4                GIMP
+custom-kiro-16	── 1.	  super + F5                Meld
+custom-kiro-17	── 1.	  super + F6                VLC
+custom-kiro-18	── 1.	  super + F7                VirtualBox
+custom-kiro-19	── 1.	  super + F9                Virt-manager
+custom-kiro-20	── 1.	  ctrl + alt + v            Vivaldi
+custom-kiro-21	── 1.	  ctrl + alt + f            Firefox
+custom-kiro-22	── 1.	  ctrl + alt + b            Brave
+custom-kiro-23	── 1.	  ctrl + alt + c            Chromium
+custom-kiro-24	── 1.	  ctrl + alt + g            Chromium
+custom-kiro-25	── 1.	  ctrl + alt + o            Opera
+custom-kiro-26	── 1.	  ctrl + alt + d            OBS Studio
+custom-kiro-27	── 1.	  ctrl + alt + End          btop (system monitor)
+custom-kiro-28	── 1.	  ctrl + shift + Escape     Task manager
+custom-kiro-29	── 1.	  ctrl + alt + e            ArchLinux Tweak Tool
+custom-kiro-30	── 1.	  ctrl + alt + a            Alacritty Tweak Tool
+custom-kiro-31	── 1.	  ctrl + alt + s            Fish Tweak Tool
+custom-kiro-32	── 1.	  ctrl + alt + z            Fastfetch Tweak Tool
+custom-kiro-33	── 1.	  ctrl + alt + p            Pamac
+custom-kiro-34	── 1.	  ctrl + alt + i            Kiro ISO Builder
+custom-kiro-35	── 1.	  ctrl + alt + m            Mintstick (ISO writer)
+custom-kiro-36	── 1.	  super + ctrl + shift + a  AI agent (claude)
+custom-kiro-37	── 1.	  super + KP_Enter          Terminal
+custom-kiro-38	── 1.	  super + shift + KP_Enter  File manager
+custom-kiro-39	── 1.	  F12                       Terminal
+custom-kiro-40	── 1.	  ctrl + alt + q            Alacritty Tweak Tool
+custom-kiro-41	── 1.	  ctrl + alt + w            Fastfetch Tweak Tool
+custom-kiro-42	── 1.	  ctrl + alt + comma        Mintstick (ISO writer)
+custom-kiro-43	── 1.	  ctrl + shift + Print      Screenshot (gnome-screenshot)
+custom-kiro-44	── 1.	  super + ctrl + Print      Screenshot (flameshot)
+custom-kiro-45	── 6.	  ctrl + alt + u            Pavucontrol
+custom-kiro-46	── 6.	  super + ctrl + a          Pavucontrol
+custom-kiro-47	── 6.	  super + alt + n           Variety next wallpaper
+custom-kiro-48	── 6.	  super + alt + p           Variety previous wallpaper
+custom-kiro-49	── 6.	  super + alt + f           Variety favorite wallpaper
+custom-kiro-50	── 6.	  alt + n                   Variety next wallpaper
+custom-kiro-51	── 6.	  alt + p                   Variety previous wallpaper
+custom-kiro-52	── 6.	  alt + f                   Variety favorite wallpaper
+custom-kiro-53	── 6.	  alt + t                   Variety trash wallpaper
+custom-kiro-54	── 6.	  super + v                 Pavucontrol
+custom-kiro-55	── 6.	  alt + Left                Variety previous wallpaper
+custom-kiro-56	── 6.	  alt + Right               Variety next wallpaper
+custom-kiro-57	── 6.	  alt + Up                  Variety pause / resume
+custom-kiro-58	── 6.	  alt + Down                Variety resume
+custom-kiro-59	── 6.	  super + ctrl + space      Variety wallpaper selector
+custom-kiro-60	── 8.	  super + ctrl + l          Lock screen
+custom-kiro-61	── 8.	  super + x                 Logout menu
+custom-kiro-62	── 8.	  ctrl + alt + k            Logout menu
+custom-kiro-63	── 8.	  ctrl + alt + l            Logout settings
+custom-kiro-64	── 8.	  super + ctrl + s          Show keybindings
+custom-kiro-65	── 8.	  super + k                 Show keybindings
+custom-kiro-66	── 1.	  super + ctrl + shift + g  Gaming Tweak Tool

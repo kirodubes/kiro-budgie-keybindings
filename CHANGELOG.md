@@ -2,6 +2,30 @@
 
 All notable changes to **kiro-budgie-keybindings** are documented here. Dates are `YYYY.MM.DD`, newest first.
 
+## 2026.12.21
+
+### What Changed
+- **New keys now reach existing users.** Once a user changes one shortcut in Keyboard settings, Budgie keeps its
+  own copy of the key list, and that copy hides every key added later (Super+Ctrl+Shift+G, Gaming Tweak Tool). The
+  keybindings overview (Super+Ctrl+S) missed new keys too: it reads the user's `~/.config/budgie-desktop/keybindings.txt`, copied
+  from skel when the user was made. A login script now adds keys that are new since the last login to both. A Kiro
+  key the user removed stays removed.
+
+### Technical Details
+- `kiro-new-keys.py`, started by `/etc/xdg/autostart/kiro-budgie-new-keys.desktop`: the same code as in
+  kiro-cinnamon-keybindings, with this package's dconf path and sheet path at the top.
+  First run: every id up to the highest `custom-kiro-<N>` in the user's list counts as offered (a gap is a key the user
+  removed); ids it has offered go to `~/.local/state/kiro-budgie-keybindings/seen`. Each line goes at the end of its own section.
+- `generate-keys.py` also writes `usr/share/kiro-budgie-keybindings/keys.list` (id, section header, sheet line).
+- Tested on riker with a copy of the script: a list without the last two keys plus a user key gets them back, a second run
+  changes nothing, a removed key is not added back; an old sheet (before Super+Ctrl+Shift+G) and a sheet without
+  every line outside section 1 both came out equal to the shipped sheet.
+
+### Files Modified
+- `generate-keys.py`, `README.md`, `CLAUDE.md`, `CHANGELOG.md`
+- New: `usr/share/kiro-budgie-keybindings/kiro-new-keys.py`, `usr/share/kiro-budgie-keybindings/keys.list`,
+  `etc/xdg/autostart/kiro-budgie-new-keys.desktop`
+
 ## 2026.12.20
 
 ### What Changed

@@ -10,6 +10,7 @@ The Kiro keyboard shortcuts for the **Budgie** desktop: the same keys the Kiro t
 | `/etc/dconf/db/local.d/50-kiro-budgie-keybindings` | 46 Budgie custom shortcuts as system defaults, plus super + q / super + shift + q to close a window |
 | `/etc/skel/.config/budgie-desktop/keybindings.txt` | the key sheet for new users |
 | `/usr/share/kiro-budgie-keybindings/keybindings.txt` | the same sheet, for users who already exist |
+| `/etc/xdg/autostart/kiro-budgie-new-keys.desktop` + `/usr/share/kiro-budgie-keybindings/kiro-new-keys.py` | at login, adds keys that are new in an update to a user's own key list and key sheet |
 
 Highlights: `super + Return` / `ctrl + alt + t` terminal (alacritty), `super + q` close window, `super + shift + f` file manager, `ctrl + alt + v/f/b/c/o` browsers,
 `ctrl + alt + e` ArchLinux Tweak Tool, `alt + n` / `super + alt + n` next wallpaper, `super + ctrl + l` lock,
@@ -33,6 +34,11 @@ It also hides the bare "labwc" entry in the login screen. budgie-desktop pulls i
 session; on its own it opens labwc without any Kiro config, a partial desktop. Budgie uses labwc inside its own
 session, and the full Kiro labwc desktop comes with kiro-labwc as "Kiro labwc".
 
+Once a user changes one shortcut in Keyboard settings, Budgie keeps its own copy of the whole list, and keys added in
+a later update would not show up for that user. A small script that runs at login adds those new keys to the
+user's list and to their `~/.config/budgie-desktop/keybindings.txt`. It remembers which keys it already added, so a Kiro
+key you removed stays removed.
+
 ## Install
 
 ```bash
@@ -43,7 +49,8 @@ ArchLinux Tweak Tool installs it with the Budgie desktop.
 
 ## Changing the keys
 
-Edit the list in `generate-keys.py` and run `python3 generate-keys.py` from the repo root: it writes the dconf
+Edit the list in `generate-keys.py` and run `python3 generate-keys.py` from the repo root: it writes `keys.list` (for
+the login script), the dconf
 file and both `keybindings.txt` copies, and stops on a duplicate key.
 
 <!-- KIRO-FUNDING-FOOTER:START — managed by Kiro-HQ/cascade-readme-footer.sh -->
