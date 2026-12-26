@@ -52,6 +52,7 @@
   ctrl + shift + Print      Screenshot (gnome-screenshot)
   super + ctrl + Print      Screenshot (flameshot)
   super + ctrl + shift + g  Gaming Tweak Tool
+  super + ctrl + shift + v  Virtual Machine Tweak Tool
 
 ── 2. Window Management ──────────────────────────────────────────────────────
   super + q                 close window
